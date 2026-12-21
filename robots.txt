@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://yeoksam.hprinter.co.kr/sitemap.xml
+
+#DaumWebMasterTool:a63c38ef4b505d79d12f28a14422d89c90851fbcf124e1746e26960c1ff06fb0:52/+Ob5WPIdvMu1wVX31Ew==
